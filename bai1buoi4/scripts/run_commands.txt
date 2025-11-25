@@ -1,0 +1,7 @@
+
+# After adding Firebase config files:
+flutter pub get
+flutter run
+# If you face firebase_core errors, follow FlutterFire CLI setup:
+# 1) flutterfire configure
+# 2) Rebuild
